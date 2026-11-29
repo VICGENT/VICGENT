@@ -8,4 +8,4 @@ $\texttt{\color{#d5c3a2}I'm}$ $\texttt{\color{#ba928e}not}$ $\texttt{\color{#a45
 
 information later
 
-@VampiricSorrow - dumbass loser named wpnz hi im the toomp to his wpnz ok? hi dad   @Pixelbrickz - LEGGYYY HIIII MY CUTIE LEGGY
+@VampiricSorrow - dumbass loser named wpnz hi im toomp ok? hi dad   @Pixelbrickz - LEGGYYY HIIII MY CUTIE LEGGY
